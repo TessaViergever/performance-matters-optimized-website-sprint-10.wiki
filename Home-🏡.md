@@ -1,4 +1,4 @@
-# Leertaak: Optimized Website ⚙✨
+# Optimized Website ⚙✨
 
 ## Inhoudsopgave
 * [Opdracht criteria ✅](#Opdrachtcriteria)
