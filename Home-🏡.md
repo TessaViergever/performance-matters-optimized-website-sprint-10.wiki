@@ -1,12 +1,12 @@
 # Optimized Website ⚙✨
 
 ## 📃 Inhoudsopgave
-* [✅ Opdracht criteria](#Opdrachtcriteria)
-* [🔍 Analyseren ](https://github.com/TessaViergever/performance-matters-optimized-website-sprint-10/wiki/Home-%F0%9F%8F%A1#-analyseren)
-* [Ontwerpen ✏️](#Ontwerpen)
-* [Bouwen 🔨](#Bouwen)
-* [Integreren ♾](#Integreren)
-* [Testen 🩺](#Testen)
+* [Opdracht criteria ✅ ](https://github.com/TessaViergever/performance-matters-optimized-website-sprint-10/wiki/Home-%F0%9F%8F%A1#-opdracht-criteria)
+* [Analyseren 🔍 ](https://github.com/TessaViergever/performance-matters-optimized-website-sprint-10/wiki/Home-%F0%9F%8F%A1#-analyseren)
+* [Ontwerpen ✏️ ](https://github.com/TessaViergever/performance-matters-optimized-website-sprint-10/wiki/Home-%F0%9F%8F%A1#%EF%B8%8F-ontwerpen)
+* [Bouwen 🔨](https://github.com/TessaViergever/performance-matters-optimized-website-sprint-10/wiki/Home-%F0%9F%8F%A1#-bouwen)
+* [Integreren ♾](https://github.com/TessaViergever/performance-matters-optimized-website-sprint-10/wiki/Home-%F0%9F%8F%A1#-integreren)
+* [Testen 🩺](https://github.com/TessaViergever/performance-matters-optimized-website-sprint-10/wiki/Home-%F0%9F%8F%A1#-testen)
 
 # 
 
