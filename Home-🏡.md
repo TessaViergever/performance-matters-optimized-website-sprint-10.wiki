@@ -1,8 +1,8 @@
 # Optimized Website ⚙✨
 
 ## 📃 Inhoudsopgave
-* [✅ Opdracht criteria](##Opdrachtcriteria)
-* [🔍 Analyseren ](##Analyseren)
+* [✅ Opdracht criteria](#Opdrachtcriteria)
+* [🔍 Analyseren ](https://github.com/TessaViergever/performance-matters-optimized-website-sprint-10/wiki/Home-%F0%9F%8F%A1#-analyseren)
 * [Ontwerpen ✏️](#Ontwerpen)
 * [Bouwen 🔨](#Bouwen)
 * [Integreren ♾](#Integreren)
