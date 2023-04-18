@@ -1,6 +1,6 @@
 # Optimized Website ⚙✨
 
-## Inhoudsopgave
+## 📃 Inhoudsopgave
 * [Opdracht criteria ✅](#Opdrachtcriteria)
 * [Analyseren 🔍](#Analyseren)
 * [Ontwerpen ✏️](#Ontwerpen)
