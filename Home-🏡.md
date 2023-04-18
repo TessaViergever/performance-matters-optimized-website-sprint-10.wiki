@@ -2,7 +2,7 @@
 
 ## 📃 Inhoudsopgave
 * [✅ Opdracht criteria](#Opdrachtcriteria)
-* [Analyseren 🔍](#Analyseren)
+* [🔍 Analyseren ](#Analyseren)
 * [Ontwerpen ✏️](#Ontwerpen)
 * [Bouwen 🔨](#Bouwen)
 * [Integreren ♾](#Integreren)
