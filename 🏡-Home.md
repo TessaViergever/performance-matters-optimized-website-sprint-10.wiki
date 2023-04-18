@@ -1,4 +1,4 @@
-# Leertaak: Optimized Website 
+# Leertaak: Optimized Website ⚙✨
 
 ## Inhoudsopgave
 * [Opdracht criteria ✅](#Opdrachtcriteria)
@@ -10,7 +10,7 @@
 
 # 
 
-## Opdracht criteria ✅
+## ✅ Opdracht criteria
 
 _Het **doel** van deze opdracht: samenwerken in één repository. Overleggen, afsrpeken wie waaraan werkt, code & design afspraken maken._
 
@@ -32,8 +32,7 @@ _... Verschillende Frontend Performance technieken zijn toegepast en gedocumente
 
 # 
 
-## Analyseren 🔍
-
+## 🔍 Analyseren 
 ### ❋ Sprintplanning, Workshop Performance Audit & start analysefase | 17-04-23
 In de analysefase hebben Michelle en ik besproken hoe we willen samenwerken. We hebben onderzocht wat we gaan maken en hebben een planning gemaakt. Michelle heeft de leertaak geforked en de repository klaargezet zodat we met dezelfde codebase kunnen werken. Daarna hebben we een Teamcanvas ingevuld. Eerst het individuele deel en onze persoonlijke doelen besproken. Vervolgens hebben we de andere vlakken van het Teamcanvas ingevuld. 
 <--! screenshot teamcanvas -->
@@ -55,7 +54,7 @@ We hebben de aangeboden bronnen van de analysefase gebruikt.
 
 #
 
-## Ontwerpen ✏️
+## ✏️ Ontwerpen 
 
 * Idee-schetsen, wireframes en wireflows 
 * Content analyseren 
@@ -68,21 +67,21 @@ We hebben de aangeboden bronnen van de analysefase gebruikt.
 
 #
 
-## Bouwen 🔨
+## 🔨 Bouwen 
 
 * 
 * 
 
 #
 
-## Integreren ♾
+## ♾ Integreren 
 
 * pagina publiceren cyclic.sh
 * Git commits
 
 #
 
-## Testen 🩺
+## 🩺 Testen 
 
 * code/design reviews 
 * user tests 
