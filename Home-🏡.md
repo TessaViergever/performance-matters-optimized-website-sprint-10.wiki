@@ -1,0 +1,100 @@
+# Leertaak: Optimized Website 
+
+## Inhoudsopgave
+* [Opdracht criteria ✅](#Opdrachtcriteria)
+* [Analyseren 🔍](#Analyseren)
+* [Ontwerpen ✏️](#Ontwerpen)
+* [Bouwen 🔨](#Bouwen)
+* [Integreren ♾](#Integreren)
+* [Testen 🩺](#Testen)
+
+# 
+
+### Opdracht criteria ✅
+
+_Het **doel** van deze opdracht: samenwerken in één repository. Overleggen, afsrpeken wie waaraan werkt, code & design afspraken maken._
+
+**_Voor deze leertaak gelden de gedragscriteria:_**
+<br>
+<br>
+_M: Je combineert aangeboden principes en conventies op het gebied van frontend, interface design en vormgeving_<br>
+_S: Je werkt in teams, vraagt begeleiding waar nodig en geeft feedback aan teamleden_<br>
+_S: Je draagt verantwoording voor eigen resultaten, verwerkt ontvangen feedback en wijst teamleden op hun verantwoording_<br>
+_C: Je kan ontwerpkeuzes, eigen ideeën en producten begrijpelijk overbrengen aan belanghebbenden_<br>
+_P: Je analyseert een vraag, signaleert knelpunten en volgt de aangeboden oplossingsrichting_
+
+**_Deze opdracht is ✅ als:_**
+
+_... Je hebt met een team aan de opdracht van een opdrachtgever gewerkt_<br>
+_... Je website is online gepubliceerd_<br>
+_... De planning, samenwerking en teamafspraken zijn gedocumenteerd in de Wiki en project-board_<br>
+_... Verschillende Frontend Performance technieken zijn toegepast en gedocumenteerd in de Living-Styleguide_<br>
+
+# 
+
+### Analyseren 🔍
+
+In de analysefase hebben Michelle en ik besproken hoe we willen samenwerken. We hebben onderzocht wat we gaan maken en hebben een planning gemaakt. Michelle heeft de leertaak geforked en de repository klaargezet zodat we met dezelfde codebase kunnen werken. Daarna hebben we een Teamcanvas ingevuld. Eerst het individuele deel en onze persoonlijke doelen besproken. Vervolgens hebben we de andere vlakken van het Teamcanvas ingevuld. 
+<--! screenshot teamcanvas -->
+
+We hebben afspraken gemaakt over onze samenwerking en stand ups ingepland voor de aankomende weken. Deze hebben we genoteerd in de [analysefase van de gezamenlijke wiki](https://github.com/mcphendriks/team-performance-matters-optimized-website/wiki/1.0-Analyseren). Ook hebben we besproken welke werkzaamheden er zijn, wie wat gaat doen en een planning gemaakt (voor zover mogelijk). Michelle heeft een [project board](https://github.com/users/mcphendriks/projects/8) aangemaakt in onze gezamenlijke repository. Hierin houden we bij wie wat doet en wanneer. We hebben alle use stories die bij het project horen bekeken en besproken. We hebben allebei een User Story uitgekozen waar we aan willen werken en een globale planning gemaakt van wat er moet gebeuren. Op het project board hebben we meerdere taken aangemaakt, verdeeld wie eraan werken en waar mogelijk een label/milestone aangehangen. Grote taken hebben we gesplitst in meerdere kleine taken. Van de taken hebben we [issues](https://github.com/mcphendriks/team-performance-matters-optimized-website/issues) gemaakt.
+
+We hebben de aangeboden bronnen van de analysefase gebruikt:
+* [How to Collaborate on GitHub](https://code.tutsplus.com/tutorials/how-to-collaborate-on-github--net-34267)
+* [download het Team Canvas](https://github.com/fdnd-task/performance-matters-fast-website/blob/main/docs/Teamcanvas.pdf)
+* [Lees instructies over het gebruik van het Teamcanvas in de deeltaak uit sprint 1](https://github.com/fdnd-task/your-tribe-team-canvas)
+* [About Githhub Projects, quickstart en best practices](https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/about-projects)
+* [Wat is een User Story?](https://agilescrumgroup.nl/wat-is-een-user-story/)
+* [What's Microproductivity?](https://blog.trello.com/microproductivity-break-tasks-into-smaller-steps)
+
+#
+
+### Ontwerpen ✏️
+
+* Idee-schetsen, wireframes en wireflows 
+* Content analyseren 
+* Welke semantische HTML elementen nodig?
+* Hoe layout in CSS maken?
+* Welke JS + CSS voor interacties/animaties
+* Schets user story in wireframe/wireflow
+* Bepaal breakpoints
+* Breakdownschets + welke elementen statisch/dynamisch + welke delen in partials opdelen
+
+#
+
+### Bouwen 🔨
+
+* 
+* 
+
+#
+
+### Integreren ♾
+
+* pagina publiceren cyclic.sh
+* Git commits
+
+#
+
+### Testen 🩺
+
+* code/design reviews 
+* user tests 
+* toegankelijkheid (Lighthouse + handmatig)
+* documenteren + evt. extra iteratie 
+
+<br>
+<img width="" alt="" src="">
+<img width="" alt="" src="">
+<img width="" alt="" src="">
+<img width="" alt="" src="">
+<img width="" alt="" src="">
+<img width="" alt="" src="">
+<img width="" alt="" src="">
+<img width="" alt="" src="">
+
+
+
+
+
+https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
