@@ -98,8 +98,3 @@ We hebben de aangeboden bronnen van de analysefase gebruikt.
 <img width="" alt="" src="">
 <img width="" alt="" src="">
 
-
-
-
-
-https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
