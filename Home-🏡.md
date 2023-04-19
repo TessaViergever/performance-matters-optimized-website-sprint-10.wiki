@@ -42,6 +42,10 @@ In de analysefase hebben Michelle en ik besproken hoe we willen samenwerken. We 
 
 We hebben afspraken gemaakt over onze samenwerking en stand ups ingepland voor de aankomende weken. Deze hebben we genoteerd in de [analysefase van de gezamenlijke wiki](https://github.com/mcphendriks/team-performance-matters-optimized-website/wiki/1.0-Analyseren). Ook hebben we besproken welke werkzaamheden er zijn, wie wat gaat doen en een planning gemaakt (voor zover mogelijk). Michelle heeft een [project board](https://github.com/users/mcphendriks/projects/8) aangemaakt in onze gezamenlijke repository. Hierin houden we bij wie wat doet en wanneer. We hebben alle use stories die bij het project horen bekeken en besproken. We hebben allebei een User Story uitgekozen waar we aan willen werken en een globale planning gemaakt van wat er moet gebeuren. Op het project board hebben we meerdere taken aangemaakt, verdeeld wie eraan werken en waar mogelijk een label/milestone aangehangen. Grote taken hebben we gesplitst in meerdere kleine taken. Van de taken hebben we [issues](https://github.com/mcphendriks/team-performance-matters-optimized-website/issues) gemaakt.
 
+### ❋ Workshop samenwerken in GitHub | 18-04-23
+
+
+
 ### ❋ Bronnen
 
 We hebben de aangeboden bronnen van de analysefase gebruikt.
@@ -57,7 +61,7 @@ We hebben de aangeboden bronnen van de analysefase gebruikt.
 
 ## ✏️ Ontwerpen 
 
-### ❋ Workshop samenwerken in GitHub, Ontwerpen | 18-04-23
+### ❋ Lo-fi schets + site map ontwerpen | 18-04-23
 
 * Idee-schetsen (lo-fi & high-fi), wireframes, wireflows, user flow, sitemap
 * Content analyseren 
