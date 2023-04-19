@@ -7,7 +7,7 @@
 * [Bouwen 🔨](https://github.com/TessaViergever/performance-matters-optimized-website-sprint-10/wiki/Home-%F0%9F%8F%A1#-bouwen)
 * [Integreren ♾](https://github.com/TessaViergever/performance-matters-optimized-website-sprint-10/wiki/Home-%F0%9F%8F%A1#-integreren)
 * [Testen 🩺](https://github.com/TessaViergever/performance-matters-optimized-website-sprint-10/wiki/Home-%F0%9F%8F%A1#-testen)
-* [Performance Audit]()
+* [Deeltaak: Performance audit 📈](https://github.com/TessaViergever/performance-matters-optimized-website-sprint-10/wiki/Home-%F0%9F%8F%A1#performance-audit-)
 
 # 
 
@@ -99,58 +99,34 @@ We hebben de aangeboden bronnen van de analysefase gebruikt.
 <img width="" alt="" src="">
 <img width="" alt="" src="">
 
+# 
 
-Home 🏡
 
-# Deeltaak/Leertaak 
+# Performance Audit 📈
 
 ## 📃 Inhoudsopgave
-* [Opdracht criteria ✅](#Opdrachtcriteria)
-* [Analyseren 🔍](#Analyseren)
-* [Ontwerpen ✏️](#Ontwerpen)
-* [Bouwen 🔨](#Bouwen)
-* [Integreren ♾](#Integreren)
-* [Testen 🩺](#Testen)
+* [Opdracht criteria ✅](https://github.com/TessaViergever/performance-matters-optimized-website-sprint-10/wiki/Home-%F0%9F%8F%A1#-opdracht-criteria-1)
+* [Analyseren 🔍](https://github.com/TessaViergever/performance-matters-optimized-website-sprint-10/wiki/Home-%F0%9F%8F%A1#-analyseren-1)
 
-# 
 
 ## ✅ Opdracht criteria
 
-_De **focus** van deze sprint:		<br>_
-_Het **doel** van deze opdracht:	 _
+_Het **doel** van deze opdracht: een Performance Audit doen met PageSpeed Insights_
 
 **_Voor deze leertaak gelden de gedragscriteria:_**
 <br>
 <br>
-_	 _<br>
-_	_<br>
-_	 _
+_P: Je analyseert een vraag, signaleert knelpunten en volgt de aangeboden oplossingsrichting._<br>
 
 **_Deze opdracht is ✅ als:_**
 
- _...	 _<br>
-_...	 _<br>
-_...	 _<br>
+_... Er is met PageSpeed Insights een Performance Audit van een bestaande website gedaan_<br>
+_...  Het onderzoek is gedocumenteerd in de Wiki van de leertaak_<br>
 
-# 
-
-# Performance Audit 📈
 
 ## 🔍 Analyseren 
 
 ### ❋ Wat? | Datum
 
-* _	_ 
-* _	_ 
-* _	_ 
-* _	_ 
-
-
-* ✔ ~~	 ~~ ➜ 
-* ✔ ~~	~~ ➜ 
-* ✔ ~~	 ~~ ➜
-* ✖ 	➜ 
-
-#
 
 
