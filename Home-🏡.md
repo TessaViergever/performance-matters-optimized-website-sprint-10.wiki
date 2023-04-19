@@ -38,7 +38,7 @@ _... Verschillende Frontend Performance technieken zijn toegepast en gedocumente
 In de analysefase hebben Michelle en ik besproken hoe we willen samenwerken. We hebben onderzocht wat we gaan maken en hebben een planning gemaakt. Michelle heeft de leertaak geforked en de repository klaargezet zodat we met dezelfde codebase kunnen werken. Daarna hebben we een Teamcanvas ingevuld. Eerst het individuele deel en onze persoonlijke doelen besproken. Vervolgens hebben we de andere vlakken van het Teamcanvas ingevuld. 
 <--! screenshot teamcanvas -->
 
-### ❋ (Online)Stand-up, Analysefase | 18-04-23
+### ❋ (Online)Stand-up, Analyseren | 18-04-23
 
 We hebben afspraken gemaakt over onze samenwerking en stand ups ingepland voor de aankomende weken. Deze hebben we genoteerd in de [analysefase van de gezamenlijke wiki](https://github.com/mcphendriks/team-performance-matters-optimized-website/wiki/1.0-Analyseren). Ook hebben we besproken welke werkzaamheden er zijn, wie wat gaat doen en een planning gemaakt (voor zover mogelijk). Michelle heeft een [project board](https://github.com/users/mcphendriks/projects/8) aangemaakt in onze gezamenlijke repository. Hierin houden we bij wie wat doet en wanneer. We hebben alle use stories die bij het project horen bekeken en besproken. We hebben allebei een User Story uitgekozen waar we aan willen werken en een globale planning gemaakt van wat er moet gebeuren. Op het project board hebben we meerdere taken aangemaakt, verdeeld wie eraan werken en waar mogelijk een label/milestone aangehangen. Grote taken hebben we gesplitst in meerdere kleine taken. Van de taken hebben we [issues](https://github.com/mcphendriks/team-performance-matters-optimized-website/issues) gemaakt.
 
@@ -57,14 +57,16 @@ We hebben de aangeboden bronnen van de analysefase gebruikt.
 
 ## ✏️ Ontwerpen 
 
-* Idee-schetsen, wireframes en wireflows 
+### ❋ Workshop samenwerken in GitHub, Ontwerpen | 18-04-23
+
+* Idee-schetsen (lo-fi & high-fi), wireframes, wireflows, user flow, sitemap
 * Content analyseren 
-* Welke semantische HTML elementen nodig?
+* mobile first, progressive enhancement (3 stappen)
 * Hoe layout in CSS maken?
 * Welke JS + CSS voor interacties/animaties
-* Schets user story in wireframe/wireflow
-* Bepaal breakpoints
-* Breakdownschets + welke elementen statisch/dynamisch + welke delen in partials opdelen
+* Breakpoints bepalen
+* Breakdownschets (welke semantische HTML elementen? Wat komt in partials?)
+
 
 #
 
