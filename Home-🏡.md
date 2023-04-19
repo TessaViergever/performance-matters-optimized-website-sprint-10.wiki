@@ -148,7 +148,9 @@ Voor deze opdracht doe je een analyse op een bestaande website. Kies een bestaan
 * [Metrics - Measuring performance and user experience](https://web.dev/metrics/)
 * [Web Performance](https://developer.mozilla.org/en-US/docs/Web/Performance)
 
-### ❋ Wat ik heb gedaan | Datum
+### ❋ Performance audit: skyscanner.nl | 19-04-2023
+
+[PageSpeed Insights rapport](https://pagespeed.web.dev/analysis/https-www-skyscanner-nl/70875vch4r?form_factor=mobile) 
 
 
 
