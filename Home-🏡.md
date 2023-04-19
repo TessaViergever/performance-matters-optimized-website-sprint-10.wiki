@@ -126,7 +126,29 @@ _...  Het onderzoek is gedocumenteerd in de Wiki van de leertaak_<br>
 
 ## 🔍 Analyseren 
 
-### ❋ Wat? | Datum
+Voor deze opdracht doe je een analyse op een bestaande website. Kies een bestaande website om een Performance Audit voor te doen. Het is interessant om een website te analyseren die niet goed performed. Eerst doe je een audit en daarna ge je bekijken hoe de performance zou kunnen worden verbeterd. Na de analyse documenteer je je bevindingen in de Wiki.
+
+1. Ga naar [PageSpeed Insights](https://pagespeed.web.dev/)
+2. Vul de URL in van de website waarvan je de performance wil testen en klik op Analyze
+3. Analyseer deze Metrics:
+* Largest Contentful Paint (LCP)
+* Cumulative Layout Shift (CLS)
+* First Contentful Paint (FCP)
+* Speed Index (SI)
+* Total Blocking Time (TBT)
+4. Lees per metric wat het is, wat het meet en hoe je het zou kunnen verbeteren
+5. Kik Learn more in de PageSpeed Insights rapprt bij de Metrics
+6. Bekijk welke Opportunities en Diagnostics zijn gevonden
+7. Documenteer per Metrics wat je hebt gevonden en hoe dit kan worden verbeterd
+8. Kopieer de link naar de resultaten van de analyse ('Copy link'-button rechtsbovenaan de pagina) 
+9. vermeld de link in de Wiki van de leertaak
+
+**❋ Bronnen analysefase**
+* [PageSpeed Insights](https://pagespeed.web.dev/)
+* [Metrics - Measuring performance and user experience](https://web.dev/metrics/)
+* [Web Performance](https://developer.mozilla.org/en-US/docs/Web/Performance)
+
+### ❋ Wat ik heb gedaan | Datum
 
 
 
