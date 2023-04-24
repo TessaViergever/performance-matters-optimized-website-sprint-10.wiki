@@ -26,7 +26,7 @@ _P: Je analyseert een vraag, signaleert knelpunten en volgt de aangeboden oploss
 
 **_Deze opdracht is ✅ als:_**
 
-_... Je hebt met een team aan de opdracht van een opdrachtgever gewerkt_<br>
+_✅ Je hebt met een team aan de opdracht van een opdrachtgever gewerkt_<br>
 _... Je website is online gepubliceerd_<br>
 _... De planning, samenwerking en teamafspraken zijn gedocumenteerd in de Wiki en project-board_<br>
 _... Verschillende Frontend Performance technieken zijn toegepast en gedocumenteerd in de Living-Styleguide_<br>
@@ -63,13 +63,17 @@ We hebben de aangeboden bronnen van de analysefase gebruikt.
 
 ### ❋ Lo-fi schets + site map ontwerpen | 18-04-23
 
-* Idee-schetsen (lo-fi & high-fi), wireframes, wireflows, user flow, sitemap
-* Content analyseren 
-* mobile first, progressive enhancement (3 stappen)
-* Hoe layout in CSS maken?
-* Welke JS + CSS voor interacties/animaties
-* Breakpoints bepalen
-* Breakdownschets (welke semantische HTML elementen? Wat komt in partials?)
+_* Idee-schetsen (lo-fi & high-fi), wireframes, wireflows, user flow, sitemap_
+_* Content analyseren _
+_* mobile first, progressive enhancement (3 stappen)_
+_* Hoe layout in CSS maken?_
+_* Welke JS + CSS voor interacties/animaties_
+_* Breakpoints bepalen_
+_* Breakdownschets (welke semantische HTML elementen? Wat komt in partials?)_
+
+### ❋ (Online)Stand-up | 24-04-23
+
+
 
 
 #
