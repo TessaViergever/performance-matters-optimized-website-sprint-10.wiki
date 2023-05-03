@@ -27,8 +27,8 @@ _P: Je analyseert een vraag, signaleert knelpunten en volgt de aangeboden oploss
 **_Deze opdracht is ✅ als:_**
 
 _✅ Je hebt met een team aan de opdracht van een opdrachtgever gewerkt_<br>
-_... Je website is online gepubliceerd_<br>
-_... De planning, samenwerking en teamafspraken zijn gedocumenteerd in de Wiki en project-board_<br>
+_✅ Je website is online gepubliceerd_<br>
+_✅ De planning, samenwerking en teamafspraken zijn gedocumenteerd in de Wiki en project-board_<br>
 _... Verschillende Frontend Performance technieken zijn toegepast en gedocumenteerd in de Living-Styleguide_<br>
 
 # 
