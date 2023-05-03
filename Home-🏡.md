@@ -130,7 +130,7 @@ _P: Je analyseert een vraag, signaleert knelpunten en volgt de aangeboden oploss
 
 **_Deze opdracht is ✅ als:_**
 
-_... Er is met PageSpeed Insights een Performance Audit van een bestaande website gedaan_<br>
+_✅ Er is met PageSpeed Insights een Performance Audit van een bestaande website gedaan_<br>
 _...  Het onderzoek is gedocumenteerd in de Wiki van de leertaak_<br>
 
 
