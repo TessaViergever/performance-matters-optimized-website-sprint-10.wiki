@@ -63,13 +63,13 @@ We hebben de aangeboden bronnen van de analysefase gebruikt.
 
 ### ❋ Lo-fi schets + site map ontwerpen | 18-04-23
 
-_* Idee-schetsen (lo-fi & high-fi), wireframes, wireflows, user flow, sitemap_
-_* Content analyseren _
-_* mobile first, progressive enhancement (3 stappen)_
-_* Hoe layout in CSS maken?_
-_* Welke JS + CSS voor interacties/animaties_
-_* Breakpoints bepalen_
-_* Breakdownschets (welke semantische HTML elementen? Wat komt in partials?)_
+* _Idee-schetsen (lo-fi & high-fi), wireframes, wireflows, user flow, sitemap_
+* _Content analyseren_
+* _mobile first, progressive enhancement (3 stappen)_
+* _Hoe layout in CSS maken?_
+* _Welke JS + CSS voor interacties/animaties_
+* _Breakpoints bepalen_
+* _Breakdownschets (welke semantische HTML elementen? Wat komt in partials?)_
 
 ### ❋ (Online)Stand-up | 24-04-23
 
