@@ -29,7 +29,7 @@ _P: Je analyseert een vraag, signaleert knelpunten en volgt de aangeboden oploss
 _✅ Je hebt met een team aan de opdracht van een opdrachtgever gewerkt_<br>
 _✅ Je website is online gepubliceerd_<br>
 _✅ De planning, samenwerking en teamafspraken zijn gedocumenteerd in de Wiki en project-board_<br>
-_... Verschillende Frontend Performance technieken zijn toegepast en gedocumenteerd in de Living-Styleguide_<br>
+_✅ Verschillende Frontend Performance technieken zijn toegepast en gedocumenteerd in de Living-Styleguide_<br>
 
 # 
 
@@ -80,6 +80,7 @@ We hebben de aangeboden bronnen van de analysefase gebruikt.
 
 ## 🔨 Bouwen 
 
+### ❋
 * 
 * 
 
@@ -90,9 +91,16 @@ We hebben de aangeboden bronnen van de analysefase gebruikt.
 * pagina publiceren cyclic.sh
 * Git commits
 
+### ❋ Mergen & Testen | 10-05-23
+
+Aantal conflicten tijdens het mergen. Verschillende opties geprobeerd om dit op te lossen. 
+1. plantReservation branche 
+
 #
 
 ## 🩺 Testen 
+
+### ❋
 
 * code/design reviews 
 * user tests 
