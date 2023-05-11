@@ -61,17 +61,117 @@ We hebben de aangeboden bronnen van de analysefase gebruikt.
 
 ## ✏️ Ontwerpen 
 
-### ❋ Lo-fi schets + site map ontwerpen | 18-04-23
+### ❋ Lo-fi schets + Site map ontwerpen | 18-04-23
+<img width="600" alt="eerste versie sitemap" src="https://github.com/TessaViergever/performance-matters-optimized-website-sprint-10/assets/112861180/5fc1261a-3506-4161-b53c-4127071ff420">
 
-* _Idee-schetsen (lo-fi & high-fi), wireframes, wireflows, user flow, sitemap_
-* _Content analyseren_
-* _mobile first, progressive enhancement (3 stappen)_
-* _Hoe layout in CSS maken?_
-* _Welke JS + CSS voor interacties/animaties_
-* _Breakpoints bepalen_
-* _Breakdownschets (welke semantische HTML elementen? Wat komt in partials?)_
+_Deze eerste versie van onze sitemap heeft Michelle gemaakt en is nagekeken door mij omdat we twijfelde of het klopte. Ik heb een tweede versie gemaakt op basis van hoe ik dacht dat de site structuur zou moeten zijn._
+
+<img width="400" alt="tweede versie sitemap" src="https://github.com/TessaViergever/performance-matters-optimized-website-sprint-10/assets/112861180/945ecdc7-865b-4c5c-a633-48581afc79cf">
+
+_Dit is de tweede versie van de sitemap._ 
+
+Op basis van deze nieuwe sitemap heb ik een issue aangemaakt: een extra ejs bestand nodig voor een plant detailpagina. Michelle gaf aan dat dit niet nodig was maar er bleef onduidelijkheid. Daarom heb ik de sitemap visueel gemaakt om het voor mezelf inzichtelijker te maken. 
+
+<img width="500" alt="een schets van de sitemap/flow van de website" src="https://github.com/TessaViergever/performance-matters-optimized-website-sprint-10/assets/112861180/3c0a88bf-c02f-4b14-beaf-de981fa0559a">
+
+_Een sitemap/schets van hoe ik denk dat de flow van de website isde sitemap/flow van de website in elkaar zit (27-4-23)_
+
+
+In de derde week hebben we samen nog eens naar de sitemap gekeken. Hier ontdekte we de reden van de onduidelijkheid: er is inderdaad geen aparte plant detailpagina, de index is de overzichtspagina en de reserveren pagina zou dan de detailpagina zijn. Dit is niet handig en willen we in een volgende sprint aanpassen (issue van gemaakt). Op basis van onze huidige site structuur heb ik een nieuwe sitemap gemaakt. 
+
+<img width="600" alt="sitemap correcte versie" src="https://github.com/TessaViergever/performance-matters-optimized-website-sprint-10/assets/112861180/6490a2b9-a03b-4c63-afc7-823b79cb1a7f">
+
+_De nieuwe, correcte sitemap van ons project van deze sprint._
+
+### ❋ Idee-schetsen (lo-fi & high-fi), wireframes, wireflows, user flow | Week 1
+
+Ik heb een ontwerp gemaakt voor de user story: [Als buurtbewoner wil ik Buurtcampus Oost laten weten dat ik een stekje kom ophalen zodat die apart wordt gehouden voor mij](https://github.com/fdnd-agency/buurtcampus-oost/issues/8). 
+
+<img width="400" alt="eerste opzetje van mijn ontwerp" src="https://github.com/TessaViergever/performance-matters-optimized-website-sprint-10/assets/112861180/ad6b303f-917b-482a-b541-6b5cd253ada3">
+
+_Stap 1: Het eerste concept voor het reserveren proces_
+
+Vervolgens heb ik een iets uitgebreidere schets gemaakt van hoe ik het reserveren ontwerp ongeveer wil hebben. Bij deze schets heb ik opgeschreven welke verschillende states er in dit proces voor kunnen komen. Voor mijn eigen overzicht vond ik het fijn om dit eerst erbij te schrijven en daarna pas verder uit te werken.
+
+<img width="400" alt="verschillende states voor het reserveren van een plantje proces" src="https://github.com/TessaViergever/performance-matters-optimized-website-sprint-10/assets/112861180/906821c2-4b55-4903-956f-476dc16718c8">
+
+_Stap 2: schets + verschillende states van het reserveren proces opgeschreven_
+
+Vervolgens heb ik deze schets uitgewerkt in Figma. Het uitwerken van schetsen in Figma kost me veel tijd, ik heb daarom alleen de mobiele versie uitgewerkt.
+
+<img width="800" alt="Figma ontwerp voor reserveren van een plantje" src="https://github.com/TessaViergever/performance-matters-optimized-website-sprint-10/assets/112861180/c39e7d44-a01e-4265-91b9-8666f96b60ca">
+
+_Stap 3: Mijn Figma ontwerp voor het reserveren van een plantje_
+
+Iedereen van ons team heeft een ontwerp gemaakt en deze in een gezamenlijk Figma project board gezet. 
+
 
 ### ❋ (Online)Stand-up | 24-04-23
+
+We hebben de nieuwe opdracht besproken en Nandita nieuw in team.
+Living styleguide (Koop teams)
+- lazy loading?
+- snellere bestandsvorm bijv svg (geen jpg/png)
+- grootte in html definen
+
+Wat doet Nandita?
+- pages losse pagina: afhandeling form
+- schetsen -> feedback
+- performance form verbeteren
+- standplaats + giftig filteren
+- hulp voor invullen persoon (welke plant/welke care)
+- form in stappen afhandelen
+
+
+Afspraken besproken en gemaakt:
+
+* Het woord “plant” i.p.v. “stek” gebruiken
+* Besloten om te wisselen naar de tweede aangeboden manier van werken: met branches i.p.v. iedereen vanuit de main. Omdat dit beter voor de veiligheid (backup) van ons project is en we op di manier elkaars code kunnen checken en kunnen oefenen met mergen.
+* We gebruiken Michelle's code als basis voor de index pagina (Michelle) en we gebruiken inviduele branches voor onze user story (Nandita)
+
+Filteren/API (Michelle - besproken)
+- info zou vanuit opdrachtgever moeten komen
+- wat moet Krijn toevoegen in API?
+- zelf een aantal opties zodat we het kunnen maken/oefenen
+
+Overzichtspagina 9 plantjes per pagina 
+- aanvullende vraag: op mobiel 9 onder elkaar?
+- gebruiker optie geven om alles te laten zien/ per 100 etc?  voor nu niet
+
+Routes in aparte mappen, CSS in aparte bestanden
+- plant reservation (tessa)
+
+Bronnen
+Page nation artikel Michelle 
+
+
+
+
+
+
+
+
+Planning
+
+Maandag 24/04:
+Schetsen design maken + screenshot in Figma toevoegen
+Starten HTML core functionaliteiten (in eigen branche)
+
+Dinsdag 25/04:
+verder met HTML core functionaliteiten 
+
+Woensdag 26/04: 
+Schetsen af
+Opzetje html (+ valideren) + performance onderzoek (tijdens bouwen info bijhouden) (artikel 46, 60)
+Maandag 08/04:
+CSS 
+
+Dinsdag 09/04:
+Mergen, conflicten oplossen + testen (performance audit)
+
+Woensdag 10/04:
+bufferdag: laatste dingetjes afronden voor oplevering
+Living styleguide aanvullen performance 
 
 
 
