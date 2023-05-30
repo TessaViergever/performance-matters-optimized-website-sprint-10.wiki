@@ -248,15 +248,19 @@ Voor deze opdracht doe je een analyse op een bestaande website. Kies een bestaan
 
 - [x] 1. Ga naar [PageSpeed Insights](https://pagespeed.web.dev/)
 - [x] 2. Vul de URL in van de website waarvan je de performance wil testen en klik op Analyze
-- [ ] 3. Analyseer deze Metrics:
-* Largest Contentful Paint (LCP)
-* Cumulative Layout Shift (CLS)
-* First Contentful Paint (FCP)
-* Speed Index (SI)
-* Total Blocking Time (TBT)
-- [ ] 4. Lees per metric wat het is, wat het meet en hoe je het zou kunnen verbeteren
-- [ ] 5. Kik Learn more in de PageSpeed Insights rapprt bij de Metrics
-- [ ] 6. Bekijk welke Opportunities en Diagnostics zijn gevonden
+- [x] 3. Analyseer deze Metrics: LCP, CLS, FCP, SI, TBT
+- [x] 4. Lees per metric wat het is, wat het meet en hoe je het zou kunnen verbeteren
+
+| Metric | Wat is het & wat meet het? | Skyscanner resultaten | Hoe kan Skyscanner verbeteren? |
+| ------------- | ------------- | ------------- |------------- |
+| ![image](https://github.com/TessaViergever/performance-matters-optimized-website-sprint-10/assets/112861180/844c50ad-6bdc-43ff-9169-88e475f81da4) | Largest Contentful Paint (LCP) is an important, stable Core Web Vital metric for measuring perceived load speed because it marks the point in the page load timeline when the page's main content has likely loaded—a fast LCP helps reassure the user that the page is useful. | ![image](https://github.com/TessaViergever/performance-matters-optimized-website-sprint-10/assets/112861180/b7f3e3c8-c68e-4fc4-8aec-840a44fd05bd) | N.v.t. |
+| ![image](https://github.com/TessaViergever/performance-matters-optimized-website-sprint-10/assets/112861180/0305b8ed-63d2-475d-8062-c7c6ffe26703) | Cumulative Layout Shift (CLS) is a stable Core Web Vital metric. It is an important, user-centric metric for measuring visual stability because it helps quantify how often users experience unexpected layout shifts—a low CLS helps ensure that the page is delightful. | ![image](https://github.com/TessaViergever/performance-matters-optimized-website-sprint-10/assets/112861180/1c9ddc51-01a4-4e1f-877f-306acf81b151)| Verbeter opties? | 
+| ![image](https://github.com/TessaViergever/performance-matters-optimized-website-sprint-10/assets/112861180/ec71ba76-5263-4bbb-b76d-9f37bdc39e11) | First Contentful Paint (FCP) is an important, user-centric metric for measuring perceived load speed because it marks the first point in the page load timeline where the user can see anything on the screen—a fast FCP helps reassure the user that something is happening. | ![image](https://github.com/TessaViergever/performance-matters-optimized-website-sprint-10/assets/112861180/cda2aaee-19cf-4cc3-a39e-97e665dfd8aa)| N.v.t.|
+|  |  Speed Index (SI) is a page load performance metric measuring how quickly the contents of a page are visibly populated. Speed Index is dependent on size of the viewport and expressed in milliseconds: the lower amount of time the better the score. | ![image](https://github.com/TessaViergever/performance-matters-optimized-website-sprint-10/assets/112861180/1a3029cb-d007-41ca-8cd5-58f79385b4a9) | Minimize main thread work, reduce JavaScript execution time, ensure text remains visible during webfont load.|
+|  | Total Blocking Time (TBT) is a Lighthouse Performance metric introduced in 2020 that quantifies your page's load responsiveness to user input. In the simplest terms, TBT measures the total amount of time your webpage was blocked, preventing the user from interacting with your page. | ![image](https://github.com/TessaViergever/performance-matters-optimized-website-sprint-10/assets/112861180/0819246b-f5d4-4dab-809d-d7c9da6c4628) | Reduce the impact of third-party code, reduce JavaScript execution time, minimize main thread work, keep request counts low and transfer sizes small.|
+
+- [x] 5. Kik Learn more in de PageSpeed Insights rapprt bij de Metrics
+- [x] 6. Bekijk welke Opportunities en Diagnostics zijn gevonden
 - [ ] 7. Documenteer per Metrics wat je hebt gevonden en hoe dit kan worden verbeterd
 - [x] 8. Kopieer de link naar de resultaten van de analyse ('Copy link'-button rechtsbovenaan de pagina) 
 - [x] 9. vermeld de link in de Wiki van de leertaak
@@ -269,6 +273,5 @@ Voor deze opdracht doe je een analyse op een bestaande website. Kies een bestaan
 ### ❋ Performance audit: skyscanner.nl | 19-04-2023
 
 [PageSpeed Insights rapport](https://pagespeed.web.dev/analysis/https-www-skyscanner-nl/70875vch4r?form_factor=mobile) 
-
 
 
