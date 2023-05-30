@@ -238,8 +238,8 @@ _P: Je analyseert een vraag, signaleert knelpunten en volgt de aangeboden oploss
 
 **_Deze opdracht is ✅ als:_**
 
-_✅ Er is met PageSpeed Insights een Performance Audit van een bestaande website gedaan_<br>
-_...  Het onderzoek is gedocumenteerd in de Wiki van de leertaak_<br>
+- [x] Er is met PageSpeed Insights een Performance Audit van een bestaande website gedaan_<br>
+- [x] Het onderzoek is gedocumenteerd in de Wiki van de leertaak_<br>
 
 
 ## 🔍 Analyseren 
@@ -261,7 +261,7 @@ Voor deze opdracht doe je een analyse op een bestaande website. Kies een bestaan
 
 - [x] 5. Kik Learn more in de PageSpeed Insights rapprt bij de Metrics
 - [x] 6. Bekijk welke Opportunities en Diagnostics zijn gevonden
-- [ ] 7. Documenteer per Metrics wat je hebt gevonden en hoe dit kan worden verbeterd
+- [x] 7. Documenteer per Metrics wat je hebt gevonden en hoe dit kan worden verbeterd
 - [x] 8. Kopieer de link naar de resultaten van de analyse ('Copy link'-button rechtsbovenaan de pagina) 
 - [x] 9. vermeld de link in de Wiki van de leertaak
 
