@@ -8,6 +8,10 @@
 * [Integreren ♾](https://github.com/TessaViergever/performance-matters-optimized-website-sprint-10/wiki/Home-%F0%9F%8F%A1#-integreren)
 * [Testen 🩺](https://github.com/TessaViergever/performance-matters-optimized-website-sprint-10/wiki/Home-%F0%9F%8F%A1#-testen)
 * [Deeltaak: Performance audit 📈](https://github.com/TessaViergever/performance-matters-optimized-website-sprint-10/wiki/Home-%F0%9F%8F%A1#performance-audit-)
+<br>
+
+* [Team Wiki](https://github.com/mcphendriks/team-performance-matters-optimized-website/wiki)
+* [Team Repository](https://github.com/mcphendriks/team-performance-matters-optimized-website)
 
 # 
 
